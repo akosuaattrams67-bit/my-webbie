@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop | Akove Clothing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">akove</div>
+        <button class="menu-toggle" id="menuToggle">&#9776;</button>
+        <nav id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="shop.html" class="active">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html" class="cart-link">Cart (<span id="cartCount">0</span>)</a>
+        </nav>
+    </header>
+
+    <section class="page-title">
+        <h1>Shop</h1>
+        <p>All our pieces in one place.</p>
+    </section>
+
+    <section class="shop">
+        <div class="shop-tools">
+            <input type="text" id="searchInput" placeholder="Search products...">
+            <select id="sortSelect">
+                <option value="default">Sort by</option>
+                <option value="low">Price: Low to High</option>
+                <option value="high">Price: High to Low</option>
+                <option value="name">Name: A - Z</option>
+            </select>
+        </div>
+
+        <div class="filters">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="dress">Dresses</button>
+            <button class="filter-btn" data-category="top">Tops</button>
+            <button class="filter-btn" data-category="bottom">Skirts &amp; Pants</button>
+        </div>
+
+        <div class="product-grid" id="productGrid">
+            <!-- products get added here with javascript -->
+        </div>
+        <p class="no-results" id="noResults">No products found.</p>
+    </section>
+
+    <!-- quick view popup -->
+    <div class="modal" id="modal">
+        <div class="modal-content">
+            <span class="close" id="closeModal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div>
+                <h2 id="modalName"></h2>
+                <p class="price" id="modalPrice"></p>
+                <p id="modalDesc"></p>
+                <button class="btn add-btn" id="modalAddBtn">Add to Cart</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-cols">
+            <div>
+                <h4>AKOVE</h4>
+                <p>Cute clothes made in Kumasi, Ghana.</p>
+            </div>
+            <div>
+                <h4>Links</h4>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">X (Twitter)</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Akove Clothing. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" title="Back to top">&#8593;</button>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/shop.js"></script>
+
+</body>
+</html>

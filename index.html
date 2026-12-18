@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akove Clothing</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;1,600&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="icon" href="images/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">akove</div>
+        <button class="menu-toggle" id="menuToggle">&#9776;</button>
+        <nav id="navLinks">
+            <a href="index.html" class="active">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+            <a href="cart.html" class="cart-link">Cart (<span id="cartCount">0</span>)</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Pretty fits for every day</h1>
+            <p>Dresses, tops and skirts we design ourselves in Kumasi.</p>
+            <a href="shop.html" class="btn">Shop Now</a>
+        </div>
+        <img src="images/hero.jpg" alt="Model in a white dress">
+    </section>
+
+    <section class="intro">
+        <h2>Welcome to Akove</h2>
+        <p>Akove is a small women's clothing brand from Kumasi. We make dresses, tops and skirts in soft
+            colours for girls who love looking cute without trying too hard.</p>
+    </section>
+
+    <!-- categories -->
+    <section class="categories">
+        <h2>Shop by Category</h2>
+        <div class="category-list">
+            <div class="category">
+                <img src="images/corset-mini-dress.jpg" alt="Dresses">
+                <h3>Dresses</h3>
+                <p>Flowy, cute and comfy</p>
+            </div>
+            <div class="category">
+                <img src="images/lace-corset-top.jpg" alt="Tops">
+                <h3>Tops</h3>
+                <p>Corsets, crop tops and more</p>
+            </div>
+            <div class="category">
+                <img src="images/pleated-mini-skirt.jpg" alt="Skirts &amp; Pants">
+                <h3>Skirts &amp; Pants</h3>
+                <p>Pleats, cargos and minis</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- featured products -->
+    <section class="featured">
+        <h2>New Arrivals</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/corset-mini-dress.jpg" alt="Blush Corset Mini Dress">
+                <h3>Blush Corset Mini Dress</h3>
+                <p class="price">GH₵ 240</p>
+                <button class="add-btn" data-id="1">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/pink-tie-top.jpg" alt="Pink Floral Tie Top">
+                <h3>Pink Floral Tie Top</h3>
+                <p class="price">GH₵ 160</p>
+                <button class="add-btn" data-id="2">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/pleated-mini-skirt.jpg" alt="Black Pleated Mini Skirt">
+                <h3>Black Pleated Mini Skirt</h3>
+                <p class="price">GH₵ 170</p>
+                <button class="add-btn" data-id="5">Add to Cart</button>
+            </div>
+            <div class="product-card">
+                <img src="images/olive-cargo-pants.jpg" alt="Mocha Cargo Set">
+                <h3>Mocha Cargo Set</h3>
+                <p class="price">GH₵ 220</p>
+                <button class="add-btn" data-id="8">Add to Cart</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- newsletter -->
+    <section class="newsletter">
+        <h2>Join the Akove Family</h2>
+        <p>Get 10% off your first order and be the first to know about new drops.</p>
+        <form id="newsletterForm">
+            <input type="email" id="newsletterEmail" placeholder="Enter your email" required>
+            <button type="submit" class="btn">Subscribe</button>
+        </form>
+        <p id="newsletterMsg"></p>
+    </section>
+
+    <footer>
+        <div class="footer-cols">
+            <div>
+                <h4>AKOVE</h4>
+                <p>Cute clothes made in Kumasi, Ghana.</p>
+            </div>
+            <div>
+                <h4>Links</h4>
+                <a href="index.html">Home</a>
+                <a href="shop.html">Shop</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div>
+                <h4>Follow Us</h4>
+                <a href="#">Instagram</a>
+                <a href="#">TikTok</a>
+                <a href="#">X (Twitter)</a>
+            </div>
+        </div>
+        <p class="copyright">&copy; 2026 Akove Clothing. All rights reserved.</p>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" title="Back to top">&#8593;</button>
+
+    <script src="js/products.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
