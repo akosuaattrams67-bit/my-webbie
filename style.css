@@ -1,0 +1,63 @@
+/* Akove - main stylesheet */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f7efe6;
+    color: #4a3228;
+}
+
+header {
+    background-color: #fffaf5;
+    color: #4a3228;
+    border-bottom: 1px solid #e6d3c3;
+    padding: 15px 30px;
+}
+
+header h1 {
+    margin: 0;
+    display: inline-block;
+}
+
+nav {
+    float: right;
+    margin-top: 8px;
+}
+
+nav a {
+    color: #4a3228;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+.hero {
+    background-color: #efe2d3;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 40px;
+    margin: 0;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #d9849b;
+    color: white;
+    padding: 10px 25px;
+    text-decoration: none;
+    margin-top: 15px;
+}
+
+.intro {
+    padding: 40px;
+    text-align: center;
+}
+
+footer {
+    background-color: #4a3228;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
