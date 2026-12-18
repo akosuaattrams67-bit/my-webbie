@@ -237,6 +237,48 @@ footer {
     background-color: var(--pink);
 }
 
+/* ---------- shop page ---------- */
+.page-title {
+    background-color: var(--soft-pink);
+    color: var(--dark);
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.page-title h1 {
+    margin: 0;
+}
+
+.shop {
+    padding: 40px;
+}
+
+.filters {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.filter-btn {
+    background-color: var(--white);
+    border: 1px solid var(--dark);
+    padding: 8px 20px;
+    margin: 5px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.filter-btn.active,
+.filter-btn:hover {
+    background-color: var(--pink);
+    border-color: var(--pink);
+    color: var(--white);
+}
+
+.shop .product-card {
+    text-align: center;
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
     .product-grid {
