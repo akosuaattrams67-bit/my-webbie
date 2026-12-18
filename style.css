@@ -281,7 +281,72 @@ footer {
 
 /* ---------- cart page ---------- */
 .cart-section {
-    padding: 40px 15%;
+    padding: 40px 8%;
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.cart-items {
+    flex: 2;
+}
+
+.cart-summary {
+    flex: 1;
+    background-color: var(--white);
+    padding: 20px;
+    border-radius: 6px;
+    border: 1px solid var(--border);
+}
+
+.cart-summary .total {
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.cart-summary .btn {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.clear-btn {
+    width: 100%;
+    margin-top: 10px;
+    background: none;
+    border: 1px solid #c0392b;
+    color: #c0392b;
+    padding: 10px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.qty-controls button {
+    width: 28px;
+    height: 28px;
+    border: 1px solid #ccc;
+    background-color: var(--light);
+    cursor: pointer;
+}
+
+.qty-controls span {
+    margin: 0 8px;
+}
+
+.remove-btn {
+    background: none;
+    border: none;
+    color: #c0392b;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.empty-cart {
+    text-align: center;
+    padding: 40px;
 }
 
 .cart-item {
@@ -296,10 +361,6 @@ footer {
 
 .cart-item img {
     width: 70px;
-}
-
-#cartTotal {
-    text-align: right;
 }
 
 /* ---------- responsive ---------- */
@@ -364,5 +425,18 @@ footer {
 
     .footer-cols {
         flex-direction: column;
+    }
+
+    .cart-section {
+        flex-direction: column;
+    }
+
+    .cart-summary {
+        width: 100%;
+    }
+
+    .cart-item {
+        flex-wrap: wrap;
+        gap: 10px;
     }
 }
