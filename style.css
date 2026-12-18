@@ -279,6 +279,29 @@ footer {
     text-align: center;
 }
 
+/* ---------- cart page ---------- */
+.cart-section {
+    padding: 40px 15%;
+}
+
+.cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--white);
+    padding: 10px 20px;
+    margin-bottom: 10px;
+    border-radius: 6px;
+}
+
+.cart-item img {
+    width: 70px;
+}
+
+#cartTotal {
+    text-align: right;
+}
+
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
     .product-grid {

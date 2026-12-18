@@ -12,7 +12,7 @@ function displayProducts(list) {
                 <img src="${product.image}" alt="${product.name}">
                 <h3>${product.name}</h3>
                 <p class="price">GH₵ ${product.price}</p>
-                <button>Add to Cart</button>
+                <button class="add-btn" data-id="${product.id}">Add to Cart</button>
             </div>
         `;
     });
